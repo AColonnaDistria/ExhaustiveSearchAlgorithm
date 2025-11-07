@@ -4,7 +4,7 @@
 
 ## Overview
 
-The `final2.py` script executes a **staged exhaustive search** to find a unique set of 20 distinct integer values ($a_0$ through $a_{19}$), each between 1 and 25 inclusive, that simultaneously satisfy a system of 10 algebraic constraints ($c_1$ through $c_{10}$).
+This script executes a **staged exhaustive search** to find a unique set of 20 distinct integer values ($a_0$ through $a_{19}$), each between 1 and 25 inclusive, that simultaneously satisfy a system of 10 algebraic constraints ($c_1$ through $c_{10}$).
 
 The objective is to find a solution vector $sol = (a_0, a_1, \dots, a_{19})$ such that the following conditions are met:
 1.  **Domain:** $1 \le a_i \le 25$ for all $i \in [0, 19]$.
@@ -62,3 +62,8 @@ The script uses four sets of partial solutions, where the final three sets build
     * **Global Test:** The `test(sol)` function confirms all 10 equations are zero.
 
 The script prints the sizes of the intermediate sets and the final solution(s) found in `S4`.
+
+# Execution
+```python
+python3 main.py
+```
